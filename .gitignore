@@ -1,0 +1,26 @@
+# ROS 2 generated files
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Backups
+*_backup.yaml
+*.zip
+*.tar.gz
+
+# Dataset and training outputs
+dataset/
+runs/
+
+# Editor settings
+.vscode/
+
+# Secrets
+.env
+*.pem
