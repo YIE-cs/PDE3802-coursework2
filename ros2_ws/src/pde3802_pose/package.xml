@@ -4,7 +4,9 @@
   <name>pde3802_pose</name>
   <version>0.1.0</version>
   <description>PDE3802 Assessment 2: object detection and 3D pose estimation published as TF frames</description>
-  <maintainer email="you@live.mdx.ac.uk">Group NN</maintainer>
+  <maintainer email="IE165@live.mdx.ac.uk">Group 01</maintainer>
+  <maintainer email="UJ048@live.mdx.ac.uk">Group 01</maintainer>
+
   <license>Apache-2.0</license>
 
   <exec_depend>rclpy</exec_depend>

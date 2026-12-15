@@ -15,8 +15,8 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='Group NN',
-    maintainer_email='you@live.mdx.ac.uk',
+    maintainer='Group 01',
+    maintainer_email='IE165@live.mdx.ac.uk',
     description='PDE3802 Assessment 2: object pose estimation to TF',
     license='Apache-2.0',
     entry_points={
