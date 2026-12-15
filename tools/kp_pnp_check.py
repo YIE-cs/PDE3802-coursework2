@@ -16,7 +16,7 @@ import numpy as np
 import yaml
 from ultralytics import YOLO
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pde3802_pose'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ros2_ws', 'src', 'pde3802_pose'))
 try:
     from pde3802_pose import pose_utils as pu      # run from the repository
 except ImportError:
@@ -45,7 +45,8 @@ for path in args.images:
         name = r.names[int(c)]
         for j, (u, v) in enumerate(xy[i]):
             cv2.circle(img, (int(u), int(v)), 5, (0, 255, 255), -1)
-            cv2.putText(img, str(j), (int(u) + 6, int(v) - 6), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 255), 1)
+            cv2.putText(img, str(j + 1), (int(u) + 6, int(v) - 6), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 255), 1)
+
         if name not in objects:
             print(f'{path}: class {name} not in config'); continue
         model_pts = np.array(objects[name]['points'], dtype=np.float64)
